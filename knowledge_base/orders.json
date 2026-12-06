@@ -1,0 +1,23 @@
+{
+    "ORD1001": {
+        "customer_name": "Alex",
+        "customer_email": "alex@example.com",
+        "product": "Nike Shoes",
+        "status": "Shipped",
+        "estimated_delivery": "5 December 2026"
+    },
+    "ORD1002": {
+        "customer_name": "John",
+        "customer_email": "john@example.com",
+        "product": "Laptop",
+        "status": "Processing",
+        "estimated_delivery": "8 December 2026"
+    },
+    "ORD1003": {
+        "customer_name": "Sarah",
+        "customer_email": "sarah@example.com",
+        "product": "Headphones",
+        "status": "Delivered",
+        "estimated_delivery": "1 December 2026"
+    }
+}

@@ -1,0 +1,118 @@
+
+{
+  "store": {
+    "name": "ShopAssist Store",
+    "currency": "GBP",
+    "currency_symbol": "£"
+  },
+  "products": [
+    {
+      "product_id": "PRD1001",
+      "name": "Wireless Bluetooth Headphones",
+      "category": "Electronics",
+      "description": "Comfortable wireless headphones with clear sound, Bluetooth connectivity and rechargeable battery.",
+      "price": 39.99,
+      "stock": 25,
+      "tags": ["headphones", "wireless", "audio", "bluetooth"]
+    },
+    {
+      "product_id": "PRD1002",
+      "name": "Smart Fitness Watch",
+      "category": "Electronics",
+      "description": "Smart fitness watch with activity tracking, heart rate monitoring and notification support.",
+      "price": 59.99,
+      "stock": 18,
+      "tags": ["watch", "fitness", "smartwatch", "fitness tracker"]
+    },
+    {
+      "product_id": "PRD1003",
+      "name": "Portable Bluetooth Speaker",
+      "category": "Electronics",
+      "description": "Compact portable speaker suitable for indoor and outdoor music listening.",
+      "price": 29.99,
+      "stock": 30,
+      "tags": ["speaker", "bluetooth", "music", "portable"]
+    },
+    {
+      "product_id": "PRD1004",
+      "name": "USB-C Fast Charging Cable",
+      "category": "Accessories",
+      "description": "Durable USB-C charging cable suitable for compatible smartphones and electronic devices.",
+      "price": 9.99,
+      "stock": 50,
+      "tags": ["charger", "usb-c", "cable", "charging"]
+    },
+    {
+      "product_id": "PRD1005",
+      "name": "Classic Cotton T-Shirt",
+      "category": "Fashion",
+      "description": "Comfortable everyday cotton T-shirt with a simple classic design.",
+      "price": 14.99,
+      "stock": 40,
+      "tags": ["t-shirt", "cotton", "clothing", "fashion"]
+    },
+    {
+      "product_id": "PRD1006",
+      "name": "Casual Running Shoes",
+      "category": "Fashion",
+      "description": "Lightweight casual running shoes designed for everyday comfort.",
+      "price": 44.99,
+      "stock": 15,
+      "tags": ["shoes", "running", "trainers", "footwear"]
+    },
+    {
+      "product_id": "PRD1007",
+      "name": "Travel Backpack",
+      "category": "Accessories",
+      "description": "Everyday backpack with multiple compartments for travel, work and personal belongings.",
+      "price": 34.99,
+      "stock": 22,
+      "tags": ["backpack", "bag", "travel", "luggage"]
+    },
+    {
+      "product_id": "PRD1008",
+      "name": "Stainless Steel Water Bottle",
+      "category": "Home & Living",
+      "description": "Reusable stainless steel water bottle for everyday hydration.",
+      "price": 12.99,
+      "stock": 35,
+      "tags": ["water bottle", "bottle", "steel", "reusable"]
+    },
+    {
+      "product_id": "PRD1009",
+      "name": "Ceramic Coffee Mug Set",
+      "category": "Home & Living",
+      "description": "Set of two ceramic coffee mugs suitable for home and office use.",
+      "price": 16.99,
+      "stock": 20,
+      "tags": ["mug", "coffee", "ceramic", "kitchen"]
+    },
+    {
+      "product_id": "PRD1010",
+      "name": "LED Desk Lamp",
+      "category": "Home & Living",
+      "description": "Modern LED desk lamp designed for reading, studying and office work.",
+      "price": 24.99,
+      "stock": 12,
+      "tags": ["lamp", "led", "desk", "lighting"]
+    },
+    {
+      "product_id": "PRD1011",
+      "name": "Organic Green Tea",
+      "category": "Groceries",
+      "description": "Green tea bags suitable for everyday hot tea preparation.",
+      "price": 5.99,
+      "stock": 45,
+      "tags": ["tea", "green tea", "organic", "beverage"]
+    },
+    {
+      "product_id": "PRD1012",
+      "name": "Premium Dark Chocolate",
+      "category": "Groceries",
+      "description": "Rich dark chocolate bar for chocolate lovers.",
+      "price": 3.49,
+      "stock": 60,
+      "tags": ["chocolate", "dark chocolate", "snacks", "sweets"]
+    }
+  ]
+}

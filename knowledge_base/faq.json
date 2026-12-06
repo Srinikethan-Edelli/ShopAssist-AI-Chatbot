@@ -1,0 +1,44 @@
+
+{
+    "company_information": {
+        "company_name": "ShopAssist",
+        "business_type": "Online Shopping"
+    },
+
+    "delivery_policy": {
+        "standard_delivery": "3-5 business days",
+        "express_delivery": "1-2 business days",
+        "delivery_tracking": "Customers can track orders using their order ID."
+    },
+
+    "return_policy": {
+        "return_period": "30 days from delivery",
+        "conditions": [
+            "Product must be unused.",
+            "Original packaging must be available.",
+            "Proof of purchase is required."
+        ],
+        "return_process": [
+            "Contact customer support.",
+            "Provide the order ID.",
+            "Submit a return request.",
+            "Wait for return approval."
+        ]
+    },
+
+    "refund_policy": {
+        "processing_time": "5-7 business days after approval",
+        "refund_method": "Original payment method",
+        "conditions": "Refunds are processed after the returned product is inspected and approved."
+    },
+
+    "cancellation_policy": {
+        "cancellation": "Orders can be cancelled before dispatch.",
+        "after_dispatch": "Customers must follow the return process."
+    },
+
+    "customer_support": {
+        "availability": "Monday to Friday",
+        "support_method": "Email and customer support"
+    }
+}
