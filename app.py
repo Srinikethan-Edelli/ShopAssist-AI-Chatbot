@@ -15,6 +15,7 @@ from database import (
     get_customer_orders,
     get_order_items,
     cancel_order,
+    create_database,
 )
 
 # =========================================
@@ -34,6 +35,29 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded",
 )
+
+
+# =========================================
+# 1A. DATABASE INITIALISATION
+# =========================================
+
+@st.cache_resource(show_spinner="Initialising ShopAssist database...")
+def initialise_database():
+    """Create database tables and load the demo catalogue once per app process."""
+    create_database()
+    return True
+
+
+try:
+    initialise_database()
+except Exception:
+    logger.exception("Database initialisation failed.")
+    st.error(
+        "ShopAssist could not initialise its database. "
+        "Please check the application logs and try again later."
+    )
+    st.stop()
+
 
 # =========================================
 # 2. CUSTOM PROFESSIONAL CSS
